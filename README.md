@@ -210,7 +210,7 @@ Is Google Vids working right now? See the [status page](https://useapi.net/statu
 
 Visit our [Discord Server](https://discord.gg/w28uK3cnmF) or [Telegram Channel](https://t.me/use_api) for any support questions and concerns.
 
-Latest video: [Gemini Omni 1.2 Flash in Google Vids: 15 seconds from one prompt, extended to 25](https://www.youtube.com/watch?v=eJ3js18XCBM). We regularly post guides and tutorials on the [YouTube Channel](https://www.youtube.com/@useapi-net).
+Latest video: [Gemini Omni 1.2 Flash in Google Vids: 15 seconds from one prompt, extended to 25](https://www.youtube.com/watch?v=eJ3js18XCBM). More videos: [a talking AI avatar from one photo](https://youtube.com/shorts/P44L9VZ8bME) and [two AI influencers launch a sneaker](https://www.youtube.com/watch?v=ofCtt7xRBCk). We regularly post guides and tutorials on the [YouTube Channel](https://www.youtube.com/@useapi-net).
 
 ## License
 
